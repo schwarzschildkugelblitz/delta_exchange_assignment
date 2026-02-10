@@ -1,0 +1,7 @@
+numpy
+polars
+matplotlib
+scipy
+scikit-learn
+xgboost
+tzdata
